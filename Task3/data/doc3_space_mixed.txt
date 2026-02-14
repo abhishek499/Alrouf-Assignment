@@ -1,0 +1,8 @@
+Space exploration is the use of astronomy and space technology to explore outer space. While the study of space is carried out mainly by astronomers with telescopes, the physical exploration of space is conducted both by unmanned robotic space probes and human spaceflight.
+
+من أهم المحطات في تاريخ استكشاف الفضاء:
+- 1957: أطلق الاتحاد السوفيتي "سبوتنيك 1"، أول قمر صناعي.
+- 1961: أصبح يوري غاغارين أول إنسان يدور حول الأرض.
+- 1969: هبطت بعثة "أبولو 11" الأمريكية على سطح القمر، وأصبح نيل أرمسترونغ أول إنسان يمشي عليه.
+
+Since then, space agencies like NASA, ESA, and others have sent probes to all planets in the solar system. The International Space Station (ISS) serves as a microgravity and space environment research laboratory.

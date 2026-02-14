@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) has a rich history dating back to ancient myths of automata. However, the field was formally founded at a workshop held on the campus of Dartmouth College in 1956. Attendees including John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon coined the term "Artificial Intelligence."
+
+Early AI research in the 1950s and 1960s focused on problem-solving and symbolic methods. Programs like the Logic Theorist and the General Problem Solver were developed to mimic human reasoning. The 1970s saw the first "AI Winter," where funding dried up due to unmet expectations.
+
+The field revived in the 1980s with the success of "Expert Systems," which simulated the decision-making ability of a human expert. By the 2010s, deep learning and neural networks revolutionized AI, leading to breakthroughs in image recognition, natural language processing, and autonomous systems.
